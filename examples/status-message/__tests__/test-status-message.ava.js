@@ -44,7 +44,7 @@ test.after(async t => {
 test('Root gets null status', async t => {
     const { root, jsvm, statusMessage } = t.context.accounts;
     const result = await jsvm.view('view_js_contract', encodeCall(statusMessage.accountId, 'get_status', [root.accountId]));
-    t.is(result, '');
+    t.is(result, null);
 });
 
 test('Ali sets then gets status', async t => {
