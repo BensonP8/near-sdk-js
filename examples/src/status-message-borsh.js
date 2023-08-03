@@ -1,4 +1,5 @@
 import {NearBindgen, call, view, near} from "near-sdk-js";
+import * as borsh from 'borsh';
 
 const schema = {
     struct: { records: {map: { key: 'string', value: 'string' }} }
